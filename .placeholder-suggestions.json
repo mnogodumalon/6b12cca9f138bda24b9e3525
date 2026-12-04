@@ -1,0 +1,19 @@
+{
+  "BaumeisterUndArchitektenDialog.tsx": {
+    "vorname": "z. B. Balthasar",
+    "nachname": "z. B. Neumann",
+    "lebensdaten": "z. B. 1687–1753",
+    "wirkungsort": "z. B. Würzburg",
+    "kurzbiografie": "Wer war die Person?",
+    "weiterfuehrender_link": "z. B. https://de.wikipedia.org"
+  },
+  "DenkmalobjekteDialog.tsx": {
+    "name": "z. B. Alte Pfarrkirche",
+    "gemeinde": "z. B. Hallstatt",
+    "lagebeschreibung": "Wo liegt das Objekt?",
+    "beteiligte_personen": "Wer war beteiligt?",
+    "wikipedia_link": "z. B. https://de.wikipedia.org/wiki/...",
+    "zuletzt_geprueft": "Wann wurde zuletzt geprüft?",
+    "hauptobjekt": "Welches Objekt ist das Original?"
+  }
+}

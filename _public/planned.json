@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "denkmalkarte",
+      "component": "designed/Denkmalkarte",
+      "title": "Denkmalkarte",
+      "endpoints": [
+        {
+          "entity": "denkmalobjekte",
+          "op": "list",
+          "fields": [
+            "name",
+            "art",
+            "stilepoche",
+            "gemeinde",
+            "standort",
+            "foto",
+            "wikipedia_link"
+          ]
+        }
+      ]
+    }
+  ]
+}
