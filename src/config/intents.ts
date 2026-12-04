@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconBuildingMonument, IconCopy, IconChecklist } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,9 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/objekt-erfassen', label: { de: 'Denkmalobjekt erfassen', en: 'Record monument' }, icon: IconBuildingMonument, description: 'Ein neues Denkmalobjekt mit Art, Epoche, Gemeinde, Standort, Foto, beteiligten Baumeistern und Eigentumsverhältnis anlegen.' },
+  { path: '/intents/dublette-markieren', label: { de: 'Dublette markieren', en: 'Mark duplicate' }, icon: IconCopy, description: 'Ein doppelt erfasstes Objekt als Dublette kennzeichnen und dem Hauptobjekt zuordnen, damit es auf der Karte nur einmal erscheint.' },
+  { path: '/intents/objekt-pruefen', label: { de: 'Objekt als geprüft eintragen', en: 'Mark object as reviewed' }, icon: IconChecklist, description: 'Den Eintrag eines Objekts prüfen, bei Privatbesitz die Zustimmung festhalten und den Prüfzeitpunkt setzen.' },
   // </custom:intents>
 ];
 
@@ -52,7 +56,7 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
 
 /**
  * When the Phase-1 bundle was deployed (ISO, set by the service together with
